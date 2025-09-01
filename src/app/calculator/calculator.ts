@@ -13,20 +13,28 @@ export class Calculator {
   result: number = 0 ;
 
   add(){
-    this.result = this.num1 + this.num2
+    this.result = this.num1 + this.num2;
+    this.num1=0;
+    this.num2=0;
   }
 
   subtract(){
     this.result = this.num1 - this.num2
+    this.num1=0;
+    this.num2=0;
   }
 
   multiply(){
     this.result = this.num1 * this.num2
+    this.num1=0;
+    this.num2=0;
   }
 
   divide(){
     if(this.num2 !== 0){
       this.result = this.num1 / this.num2
+      this.num1=0;
+      this.num2=0;
     }
     else{
       alert("Division by Zero is not possible")
