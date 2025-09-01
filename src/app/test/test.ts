@@ -7,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrl: './test.css'
 })
 export class Test {
-
+  name = "List of courses"
 }
