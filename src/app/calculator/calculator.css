@@ -1,6 +1,28 @@
 .calc{
     position: absolute;
-    top: 40%;
-    left: 40%;
-    
+    top: 20%;
+    left: 35%;
+    border-radius: 10px;
+    background-color: antiquewhite;
+    padding: 20px;
+    margin: 10px;
+    width: 30%;
+    text-align: center;
+}
+input{
+    padding: 10px;
+    width: 50%;
+    margin: 10px;
+    border-radius: 10px;
+    border: none;
+}
+button{
+    padding: 10px;
+    margin: 10px;
+    width: 70px;
+    background-color: aquamarine;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
 }
