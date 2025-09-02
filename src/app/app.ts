@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, Inject, signal } from '@angular/core';
 import { Parent } from './parent/parent';
 
 @Component({
@@ -10,4 +10,5 @@ import { Parent } from './parent/parent';
 })
 export class App {
   protected readonly title = signal('anjular-programs');
+  constructor(@Inject('APP_NAME') public appName:string){}
 }
