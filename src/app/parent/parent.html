@@ -1,3 +1,2 @@
 <p>Parent component</p>
-<p>Message from parent : {{parentMessage}}</p>
-<app-child [message] = "parentMessage"></app-child>
+<app-child (thankParent) = "receiveThanks($event)"></app-child>

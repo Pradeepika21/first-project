@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, EventEmitter, Output } from '@angular/core';
 
 @Component({
   selector: 'app-child',
@@ -7,5 +7,9 @@ import { Component, Input } from '@angular/core';
   styleUrl: './child.css'
 })
 export class Child {
-  @Input() message : string = '';
+  @Output() thankParent = new EventEmitter<string>();
+
+  sendData(){
+    this.thankParent.emit("Thank you for the chocolate!")
+  }
 }

@@ -1,5 +1,5 @@
 import { CommonModule } from '@angular/common';
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Child } from '../child/child';
 
@@ -10,5 +10,11 @@ import { Child } from '../child/child';
   styleUrl: './parent.css'
 })
 export class Parent {
-  parentMessage = "Hey, I bought a chocolate"
+  childMessage = '';
+
+  receiveThanks(message:string){
+    this.childMessage=message;
+    console.log("message from child" , message)
+  }
+  
 }
