@@ -1,3 +1,4 @@
+<p style="color: brown; font-weight: bold;">--------- Template-driven Forms-----------</p>
 <form #userForm="ngForm" (ngSubmit)="onSubmit(userForm)">
     <label>Name</label>
     <input type="text" name="name" [(ngModel)]="user.name" required><br><br>
@@ -27,3 +28,5 @@
 
 <p>Form value : {{userForm.value | json}}</p>
 <p>User Object: {{user | json}}</p>
+<p style="color: brown; font-weight: bold;">--------Reactive Forms-----------</p>
+<app-reactive-form></app-reactive-form>

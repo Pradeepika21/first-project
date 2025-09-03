@@ -1,11 +1,12 @@
 import { CommonModule, JsonPipe } from '@angular/common';
 import { Component, Inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
+import { ReactiveForm } from './reactive-form/reactive-form';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [FormsModule, JsonPipe, CommonModule],
+  imports: [FormsModule, JsonPipe, CommonModule, ReactiveForm],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

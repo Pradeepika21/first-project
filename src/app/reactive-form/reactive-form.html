@@ -1,0 +1,17 @@
+<form [formGroup]="userForm" (ngSubmit)="onSubmit()">
+    <input formControlName="name" placeholder="Enter name">
+    <div *ngIf="userForm.controls['name'].invalid && userForm.controls['name'].touched">
+        Name is required(min 3 chars)
+    </div><br><br>
+
+    <input formControlName="email" placeholder="Enter email">
+    <div *ngIf="userForm.controls['email'].invalid && userForm.controls['email'].touched">
+        Enter a valid email
+    </div><br><br>
+
+    <input formControlName="password" placeholder="Enter the password">
+    <div *ngIf="userForm.controls['password'].invalid && userForm.controls['password'].touched">
+        Password must be atleast 8 chars
+    </div><br><br>
+    <button type="submit" [disabled]="!userForm.invalid">Submit</button>
+</form>
