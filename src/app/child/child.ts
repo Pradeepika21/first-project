@@ -4,7 +4,7 @@ import { Component, EventEmitter, Input, Output } from '@angular/core';
   selector: 'app-child',
   imports: [],
   templateUrl: './child.html',
-  styleUrls: ['./child.css','']
+  styleUrl: './child.css'
 })
 export class Child {
   @Output() thankParent = new EventEmitter<string>();
