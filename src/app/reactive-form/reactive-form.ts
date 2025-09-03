@@ -1,6 +1,6 @@
 import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
-import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
+import { FormArray, FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 
 @Component({
   selector: 'app-reactive-form',
@@ -16,7 +16,8 @@ export class ReactiveForm {
   this.userForm = this.fb.group({
     name:['',[Validators.required, Validators.minLength(3)]],
     email:['',[Validators.required, Validators.email]],
-    password:['',Validators.required, Validators.minLength(8)]
+    password:['',Validators.required, Validators.minLength(8)],
+    skills : this.fb.array([]) //formarray
   });
 }
   //this is writing manually if not injected service
@@ -26,6 +27,16 @@ export class ReactiveForm {
       email : new FormControl('')
   });
 */
+
+  //getter to access formarray
+  get skills():FormArray{
+    return this.userForm.get('skills') as FormArray;
+  }
+
+  //add a new empty formcontrol to push the skills
+  addSkills(){
+    this.skills.push(this.fb.control(''));
+  }
   onSubmit(){
     console.log(this.userForm.value);
     this.userForm.reset()
