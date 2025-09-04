@@ -12,7 +12,8 @@ import { ReactiveForm } from './reactive-form/reactive-form';
 })
 export class App {
   protected readonly title = signal('anjular-programs');
-  constructor(@Inject('APP_NAME') public appName:string){}
+  constructor(@Inject('APP_NAME') public appName:string){} //@inject example
+  //template driven forms
   user = {
     name :'',
     email : '',
